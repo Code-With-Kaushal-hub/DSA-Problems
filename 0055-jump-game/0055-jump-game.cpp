@@ -1,22 +1,29 @@
 class Solution {
 public:
-    bool canJump(vector<int>& nums) {
-        int n = nums.size();
-
-        vector<int> dp(n, 0);
-
-        dp[n-1] = 1;
-
-        for(int i = n-2; i >= 0; i--) {
-            for(int j = 1; j <= nums[i]; j++) {
-
-                if(i+j < n && dp[i+j] == 1) {
-                    dp[i] = 1;
-                    break;
+    bool fun(vector<int>& nums,int i, vector<int>&dp){
+        if(i==nums.size()-1){
+            return true;
+        }
+        else if(i>nums.size()-1){
+            return false;
+        }
+        for(int j=1;j<=nums[i];j++){
+            if(dp[i+j]!=-1){
+                if(dp[i+j]==1){
+                    return 1;
                 }
             }
+            else if(fun(nums,i+j,dp)){
+                dp[i+j]=true;
+                return dp[i+j];
+            }
         }
-
-        return dp[0];
+        dp[i]=false;
+        return dp[i];
+        
+    }
+    bool canJump(vector<int>& nums) {
+        vector<int>dp(nums.size()+1,-1);
+        return fun(nums,0,dp);
     }
 };
