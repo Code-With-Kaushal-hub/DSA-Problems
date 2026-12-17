@@ -1,39 +1,41 @@
 class Solution {
 public:
-    bool fun(vector<int>& weights,int i,int days){
-        int n_days=1,wthold=0;
-        for(int j=0;j<weights.size();j++ ){
-            if(wthold+weights[j]<=i){
-               wthold+= weights[j];
+    bool fun(vector<int>& weights,int capacity, int days){
+        int curr_fill=0;
+        int curr_day=0;
+        for(int i=0;i<weights.size();i++){
+            if(curr_fill+weights[i]>capacity){
+                curr_day++;
+                curr_fill=weights[i];
             }
             else{
-                n_days++;
-                wthold=weights[j];
+                curr_fill+=weights[i];
             }
         }
-        if(n_days<=days){
-            return true;
+        curr_day++;
+        if(curr_day>days){
+            return false;
         }
-        return false;
+        return true;
     }
     int shipWithinDays(vector<int>& weights, int days) {
-        int ma=INT_MIN;
         int sum=0;
-        for(int i=0;i<weights.size();i++){
-            sum=sum+weights[i];
-            ma=max(ma,weights[i]);
+        int mx=*max_element(weights.begin(),weights.end());
+        for(int i:weights){
+            sum+=i;
         }
-        int low=ma;
-        int high=sum;
-        while(low<=high){
-            int mid=low+((high-low)/2);
-            if(fun(weights,mid,days)){
-                high=mid-1;
+        int l=mx;
+        int h=sum;
+        while(l<h){
+            int mid=l+(h-l)/2;
+            bool x=fun(weights,mid,days);
+            if(x){
+                h=mid;
             }
             else{
-                low=mid+1;
+                l=mid+1;
             }
         }
-        return low;
+        return h;
     }
 };
