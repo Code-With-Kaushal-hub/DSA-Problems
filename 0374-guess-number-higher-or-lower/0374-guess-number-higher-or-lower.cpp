@@ -10,25 +10,24 @@
 class Solution {
 public:
     int guessNumber(int n) {
-        int l=1;
-        int h=n;
-        int mid;
-        while(l<=h){
-            mid=l+(h-l)/2;
+         int l = 0;
+        int h = n;
+
+        // Last occurrence
+        while(l <= h) {
+            int mid = l + (h - l) / 2;
             int x=guess(mid);
             if(x==0){
-                
-               return mid; 
+                return mid;
             }
-            else if(x==-1){
-                h=mid-1;
+            else if( x==1) {
+                l = mid + 1;
             }
-            else if(x==1){
-                
-                l=mid+1;
+            else {
+                h = mid - 1;
             }
         }
-        return 0;
+        return -1;
         
     }
 };
