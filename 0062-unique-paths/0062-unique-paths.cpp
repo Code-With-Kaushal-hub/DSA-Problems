@@ -1,27 +1,19 @@
 class Solution {
 public:
-    int c=0;
-    int fun(int i,int j,int m,int n,vector<vector<int>>& vec) {
-
-        if (i==m&&j==n)
-        
+    int fun(int m,int n,int i,int j,vector<vector<int>>&dp){
+        if(i==m&&j==n){
             return 1;
+        }
         if(i>m||j>n){
             return 0;
         }
-        if(vec[i][j]!=-1){
-            return vec[i][j];
+        if(dp[i][j]!=-1){
+            return dp[i][j];
         }
-        
-        int l = fun(i+1,j,m,n,vec);
-        int r = fun(i,j+1,m,n,vec);
-
-       vec[i][j]=l+r;
-
-        return l+r;
+        return dp[i][j]=fun(m,n,i+1,j,dp)+fun(m,n,i,j+1,dp);
     }
     int uniquePaths(int m, int n) {
-        vector<vector<int>> vec(m+1,vector<int>(n+1,-1));
-        return fun(1,1,m,n,vec);
+        vector<vector<int>>dp(m+1,vector<int>(n+1,-1));
+        return fun(m,n,1,1,dp);
     }
 };
