@@ -11,33 +11,13 @@
  */
 class Solution {
 public:
-    int bfs(TreeNode* root){
-        queue<TreeNode*>q;
-        q.push(root);
-        int count=0;
-        while(!q.empty()){
-            int n=q.size();
-            for(int i=0;i<n;i++){
-                TreeNode* x=q.front();
-                q.pop();
-                if(x->left!=NULL){
-                    q.push(x->left);
-                }
-                if(x->right!=NULL){
-                    q.push(x->right);
-                }
-             
-
-            }
-            count++;
-        }
-        return count;
-
-    }
-    int maxDepth(TreeNode* root) {
+    int fun(TreeNode* root){
         if(root==NULL){
             return 0;
         }
-        return bfs(root);
+        return 1+max(fun(root->left),fun(root->right));
+    }
+    int maxDepth(TreeNode* root) {
+        return fun(root);
     }
 };
