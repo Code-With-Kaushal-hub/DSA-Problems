@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0437-path-sum-iii](https://github.com/Code-With-Kaushal-hub/DSA-Problems/tree/master/0437-path-sum-iii) |
 | [0449-serialize-and-deserialize-bst](https://github.com/Code-With-Kaushal-hub/DSA-Problems/tree/master/0449-serialize-and-deserialize-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/Code-With-Kaushal-hub/DSA-Problems/tree/master/0543-diameter-of-binary-tree) |
+| [0547-number-of-provinces](https://github.com/Code-With-Kaushal-hub/DSA-Problems/tree/master/0547-number-of-provinces) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Code-With-Kaushal-hub/DSA-Problems/tree/master/0662-maximum-width-of-binary-tree) |
 | [0733-flood-fill](https://github.com/Code-With-Kaushal-hub/DSA-Problems/tree/master/0733-flood-fill) |
 | [0802-find-eventual-safe-states](https://github.com/Code-With-Kaushal-hub/DSA-Problems/tree/master/0802-find-eventual-safe-states) |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0210-course-schedule-ii](https://github.com/Code-With-Kaushal-hub/DSA-Problems/tree/master/0210-course-schedule-ii) |
 | [0322-coin-change](https://github.com/Code-With-Kaushal-hub/DSA-Problems/tree/master/0322-coin-change) |
 | [0449-serialize-and-deserialize-bst](https://github.com/Code-With-Kaushal-hub/DSA-Problems/tree/master/0449-serialize-and-deserialize-bst) |
+| [0547-number-of-provinces](https://github.com/Code-With-Kaushal-hub/DSA-Problems/tree/master/0547-number-of-provinces) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Code-With-Kaushal-hub/DSA-Problems/tree/master/0662-maximum-width-of-binary-tree) |
 | [0733-flood-fill](https://github.com/Code-With-Kaushal-hub/DSA-Problems/tree/master/0733-flood-fill) |
 | [0802-find-eventual-safe-states](https://github.com/Code-With-Kaushal-hub/DSA-Problems/tree/master/0802-find-eventual-safe-states) |
@@ -400,6 +402,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0207-course-schedule](https://github.com/Code-With-Kaushal-hub/DSA-Problems/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Code-With-Kaushal-hub/DSA-Problems/tree/master/0210-course-schedule-ii) |
+| [0547-number-of-provinces](https://github.com/Code-With-Kaushal-hub/DSA-Problems/tree/master/0547-number-of-provinces) |
 | [0802-find-eventual-safe-states](https://github.com/Code-With-Kaushal-hub/DSA-Problems/tree/master/0802-find-eventual-safe-states) |
 ## Topological Sort
 |  |
@@ -659,6 +662,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Code-With-Kaushal-hub/DSA-Problems/tree/master/0128-longest-consecutive-sequence) |
+| [0547-number-of-provinces](https://github.com/Code-With-Kaushal-hub/DSA-Problems/tree/master/0547-number-of-provinces) |
 ## Quicksort
 |  |
 | ------- |
