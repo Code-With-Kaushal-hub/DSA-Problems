@@ -11,10 +11,10 @@ public:
        }
        int bac=1;
        for(int i=0;i<=nums.size()-1;i++){
-           po[i]=bac*pro[i];
+           pro[i]=bac*pro[i];
            bac=bac*nums[i];
        }
     
-       return po;
+       return pro;
     }
 };
